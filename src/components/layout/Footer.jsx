@@ -52,7 +52,7 @@ const socialLinks = [
   { Icon: GithubIcon, href: 'https://github.com', label: 'GitHub' },
   { Icon: LinkedinIcon, href: 'https://linkedin.com', label: 'LinkedIn' },
   { Icon: TwitterXIcon, href: 'https://twitter.com', label: 'Twitter' },
-  { Icon: Mail, href: 'mailto:hello@ai-engineer.dev', label: 'Email' },
+  { Icon: Mail, href: 'mailto:m.saadsaeed7223@gmail.com', label: 'Email' },
   { Icon: MessageCircle, href: 'https://wa.me/1234567890', label: 'WhatsApp' },
 ]
 

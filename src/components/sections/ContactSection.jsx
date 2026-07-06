@@ -40,7 +40,7 @@ const socials = [
   { icon: LinkedinIcon, label: 'LinkedIn', href: 'https://linkedin.com', color: '#0a66c2', bg: 'rgba(10,102,194,0.1)' },
   { icon: GithubIcon, label: 'GitHub', href: 'https://github.com', color: '#131b2e', bg: 'rgba(19,27,46,0.1)' },
   { icon: MessageCircle, label: 'WhatsApp', href: 'https://wa.me/1234567890', color: '#25d366', bg: 'rgba(37,211,102,0.1)' },
-  { icon: Mail, label: 'Email', href: 'mailto:hello@ai-engineer.dev', color: '#004ac6', bg: 'rgba(0,74,198,0.1)' },
+  { icon: Mail, label: 'Email', href: 'mailto:m.saadsaeed7223@gmail.com', color: '#004ac6', bg: 'rgba(0,74,198,0.1)' },
 ]
 
 export function ContactSection() {
