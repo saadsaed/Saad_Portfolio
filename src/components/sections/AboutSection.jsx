@@ -81,7 +81,7 @@ export function AboutSection() {
             <div className="absolute -inset-6 bg-gradient-to-tr from-[var(--accent)] to-[var(--accent-muted)] opacity-10 blur-2xl rounded-3xl group-hover:opacity-15 transition-opacity duration-700" />
 
             {/* Main card */}
-            <div className="relative glass-card rounded-3xl overflow-hidden aspect-square flex items-center justify-center">
+            <div className="relative glass-card rounded-[20px] !p-0 overflow-hidden aspect-square flex items-center justify-center">
               {/* Dark room tech image using CSS art */}
               <div
                 className="absolute inset-0"
@@ -122,7 +122,7 @@ export function AboutSection() {
             </div>
 
             {/* Floating badge */}
-            <div className="absolute -bottom-4 -right-4 glass-card rounded-2xl px-4 py-3 shadow-lg border border-zinc-200 dark:border-white/10">
+            <div className="absolute -bottom-4 -right-4 glass-effect rounded-2xl px-4 py-3 shadow-lg border border-zinc-200 dark:border-white/10">
               <div className="flex items-center gap-2.5">
                 <div className="w-10 h-10 electric-gradient rounded-xl flex items-center justify-center">
                   <Cpu size={18} className="text-black" />

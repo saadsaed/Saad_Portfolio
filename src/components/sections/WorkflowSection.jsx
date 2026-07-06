@@ -106,7 +106,7 @@ export function WorkflowSection() {
               className={`px-5 py-2.5 rounded-full font-semibold text-sm transition-all duration-200 border ${
                 activeWorkflow === key
                   ? 'electric-gradient text-white border-transparent shadow-[0_4px_16px_rgba(110,231,183,0.35)] font-bold'
-                  : 'glass-card text-zinc-400 border-zinc-200 dark:border-white/10 hover:border-zinc-500 hover:text-brand-primary bg-transparent'
+                  : 'glass-effect text-zinc-400 border-zinc-200 dark:border-white/10 hover:border-zinc-500 hover:text-brand-primary bg-transparent'
               }`}
             >
               {workflows[key].title.split(' ').slice(0, 2).join(' ')}
@@ -124,7 +124,7 @@ export function WorkflowSection() {
             transition={{ duration: 0.3 }}
             className="mb-8"
           >
-            <div className="glass-card rounded-2xl p-5 border-l-4 border-[var(--accent)] flex items-start gap-4 border border-zinc-200 dark:border-white/10 bg-transparent">
+            <div className="glass-effect rounded-2xl p-5 border-l-4 border-[var(--accent)] flex items-start gap-4 border border-zinc-200 dark:border-white/10 bg-transparent">
               <div className="w-10 h-10 electric-gradient rounded-xl flex items-center justify-center flex-shrink-0">
                 <Zap size={18} className="text-black fill-black" />
               </div>
@@ -165,7 +165,7 @@ export function WorkflowSection() {
                   <button
                     id={`workflow-node-${node.id}`}
                     onClick={() => setExpandedNode(expandedNode === node.id ? null : node.id)}
-                    className={`w-full text-left glass-card rounded-xl p-4 space-y-2 transition-all duration-200 group border border-zinc-200 dark:border-white/10 bg-transparent ${
+                    className={`w-full text-left glass-effect rounded-xl p-4 space-y-2 transition-all duration-200 group border border-zinc-200 dark:border-white/10 bg-transparent ${
                       expandedNode === node.id
                         ? 'border-[var(--accent)] shadow-[0_0_0_2px_rgba(5,150,105,0.1),0_8px_24px_rgba(5,150,105,0.08)] dark:shadow-[0_0_0_2px_rgba(110,231,183,0.2),0_8px_24px_rgba(110,231,183,0.12)] -translate-y-1'
                         : 'hover:-translate-y-1 hover:border-zinc-300 dark:hover:border-white/20'

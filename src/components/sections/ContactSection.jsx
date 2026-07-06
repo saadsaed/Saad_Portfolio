@@ -111,7 +111,7 @@ export function ContactSection() {
             className="space-y-6"
           >
             {/* Quick info */}
-            <div className="glass-card rounded-2xl p-6 space-y-4 border border-zinc-200 dark:border-white/10 bg-transparent">
+            <div className="glass-effect rounded-2xl p-6 space-y-4 border border-zinc-200 dark:border-white/10 bg-transparent">
               <h3 className="font-bold text-brand-primary">Quick Info</h3>
               {[
                 { icon: Clock, label: 'Response Time', value: 'Within 24 hours' },
@@ -130,7 +130,7 @@ export function ContactSection() {
             </div>
 
             {/* Social links */}
-            <div className="glass-card rounded-2xl p-6 space-y-4 border border-zinc-200 dark:border-white/10 bg-transparent">
+            <div className="glass-effect rounded-2xl p-6 space-y-4 border border-zinc-200 dark:border-white/10 bg-transparent">
               <h3 className="font-bold text-brand-primary">Connect With Me</h3>
               {socials.map((social) => (
                 <a
@@ -159,7 +159,7 @@ export function ContactSection() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="lg:col-span-2"
           >
-            <div className="glass-card rounded-3xl p-8 relative overflow-hidden border border-zinc-200 dark:border-white/10 bg-transparent">
+            <div className="glass-card rounded-[20px] p-8 relative overflow-hidden border border-zinc-200 dark:border-white/10 bg-transparent">
               {/* Gradient border top */}
               <div className="absolute top-0 left-0 right-0 h-0.5 electric-gradient" />
 

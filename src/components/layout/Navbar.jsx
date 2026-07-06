@@ -94,7 +94,7 @@ export function Navbar() {
           {/* Theme Toggle */}
           <button
             onClick={toggleTheme}
-            className="w-10 h-10 flex items-center justify-center rounded-xl glass-card hover:scale-105 transition-transform cursor-pointer"
+            className="w-10 h-10 flex items-center justify-center rounded-full glass-effect hover:scale-105 transition-transform cursor-pointer"
             aria-label="Toggle theme"
           >
             {theme === 'dark' ? (
@@ -117,7 +117,7 @@ export function Navbar() {
           <button
             id="mobile-menu-btn"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden w-10 h-10 flex items-center justify-center rounded-xl glass-card"
+            className="md:hidden w-10 h-10 flex items-center justify-center rounded-full glass-effect"
             aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
           >
             <AnimatePresence mode="wait">

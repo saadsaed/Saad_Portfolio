@@ -76,11 +76,11 @@ export function ResultsSection() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
               whileHover={{ y: -6, transition: { duration: 0.2 } }}
-              className="glass-card rounded-2xl p-6 border border-zinc-200 dark:border-white/10 bg-transparent relative overflow-hidden group flex flex-col items-center text-center"
+              className="glass-card rounded-[20px] p-8 border border-zinc-200 dark:border-white/10 bg-transparent relative overflow-hidden group flex flex-col items-center text-center"
             >
               {/* Hover glow */}
               <div
-                className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"
+                className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-[20px]"
                 style={{ background: `radial-gradient(circle at center, ${cert.bg} 0%, transparent 70%)` }}
               />
 

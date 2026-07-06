@@ -89,11 +89,11 @@ export function ServicesSection() {
               key={service.id}
               variants={cardVariants}
               whileHover={{ y: -8, transition: { duration: 0.25 } }}
-              className="glass-card rounded-2xl p-7 flex flex-col gap-5 group relative overflow-hidden border border-zinc-200 dark:border-white/10"
+              className="glass-card rounded-[20px] p-8 flex flex-col gap-5 group relative overflow-hidden border border-zinc-200 dark:border-white/10"
             >
               {/* Glow on hover */}
               <div
-                className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl"
+                className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-[20px]"
                 style={{ background: `radial-gradient(circle at top left, ${service.bg} 0%, transparent 60%)` }}
               />
 

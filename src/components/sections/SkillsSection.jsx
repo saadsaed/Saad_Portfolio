@@ -52,7 +52,7 @@ export function SkillsSection() {
             </div>
 
             {/* Large stat */}
-            <div className="glass-card rounded-2xl p-6 mt-4">
+            <div className="glass-effect rounded-2xl p-6 mt-4">
               <div className="text-5xl font-black electric-gradient-text">12</div>
               <div className="font-mono text-xs font-semibold uppercase tracking-widest text-zinc-500 mt-1">Grounded Toolkit Items</div>
               <p className="text-sm text-zinc-400 mt-2 leading-relaxed">
@@ -71,7 +71,7 @@ export function SkillsSection() {
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.5, delay: i * 0.05 }}
                 whileHover={{ y: -6, transition: { duration: 0.2 } }}
-                className="glass-card rounded-2xl p-4 flex items-center gap-3 group"
+                className="glass-effect rounded-2xl p-4 flex items-center gap-3 group"
               >
                 {/* Logo */}
                 <div

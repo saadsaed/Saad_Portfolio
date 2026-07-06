@@ -107,7 +107,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="text-[clamp(36px,5.5vw,64px)] font-bold leading-[1.1] tracking-[-0.04em] text-brand-primary"
+            className="text-[clamp(36px,5.5vw,56px)] font-bold leading-[1.1] tracking-[-0.04em] text-brand-primary"
           >
             Building Real Automation,{' '}
             <span className="electric-gradient-text">One System</span>{' '}

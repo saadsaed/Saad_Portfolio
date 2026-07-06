@@ -48,7 +48,7 @@ export default {
         },
       },
       fontFamily: {
-        inter: ['Inter', 'sans-serif'],
+        inter: ['"Plus Jakarta Sans"', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'monospace'],
       },
       fontSize: {

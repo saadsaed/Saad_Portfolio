@@ -90,7 +90,7 @@ export function TimelineSection() {
                   <motion.div
                     initial={{ opacity: 0, y: -10 }}
                     animate={{ opacity: 1, y: 0 }}
-                    className="glass-card rounded-xl p-3 text-left w-full border border-zinc-200 dark:border-white/10 bg-transparent"
+                    className="glass-effect rounded-xl p-3 text-left w-full border border-zinc-200 dark:border-white/10 bg-transparent"
                     style={{ borderColor: `${step.color}30` }}
                   >
                     <p className="text-[11px] text-zinc-300 leading-relaxed mb-2">{step.description}</p>
@@ -135,7 +135,7 @@ export function TimelineSection() {
                 </div>
 
                 <div
-                  className="glass-card rounded-2xl p-4 flex-1 cursor-pointer border border-zinc-200 dark:border-white/10 bg-transparent"
+                  className="glass-effect rounded-2xl p-4 flex-1 cursor-pointer border border-zinc-200 dark:border-white/10 bg-transparent"
                   onClick={() => setActiveStep(activeStep === step.id ? null : step.id)}
                 >
                   <div className="flex items-center justify-between mb-1">

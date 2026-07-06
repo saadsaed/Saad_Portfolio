@@ -86,7 +86,7 @@ function ProjectCard({ project }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.6 }}
-      className="glass-card rounded-3xl overflow-hidden flex flex-col group h-full border border-zinc-200 dark:border-white/10 bg-transparent"
+      className="glass-card !p-0 rounded-[20px] overflow-hidden flex flex-col group h-full border border-zinc-200 dark:border-white/10 bg-transparent"
     >
       {/* Visual header */}
       <div className={`relative overflow-hidden ${project.size === 'large' ? 'h-56' : 'h-44'}`}>
@@ -111,7 +111,7 @@ function ProjectCard({ project }) {
       </div>
 
       {/* Content */}
-      <div className="p-6 flex flex-col flex-1 gap-4">
+      <div className="p-8 flex flex-col flex-1 gap-4">
         {/* Tags */}
         <div className="flex flex-wrap gap-2">
           <span
