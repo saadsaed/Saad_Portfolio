@@ -59,14 +59,28 @@ export function ContactSection() {
   const onSubmit = async (data) => {
     setIsSubmitting(true)
     try {
-      const res = await fetch('https://formspree.io/f/YOUR_FORM_ID', {
+      const accessKey = import.meta.env.VITE_WEB3FORMS_KEY || 'YOUR_ACCESS_KEY_HERE'
+      const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data),
+        headers: { 
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          access_key: accessKey,
+          name: data.name,
+          email: data.email,
+          company: data.company,
+          projectType: data.projectType,
+          message: data.message,
+        }),
       })
-      if (res.ok) {
+      const result = await res.json()
+      if (result.success) {
         setIsSubmitted(true)
         reset()
+      } else {
+        console.error('Web3Forms submission failed:', result.message)
       }
     } catch (error) {
       console.error('Form submission error:', error)
