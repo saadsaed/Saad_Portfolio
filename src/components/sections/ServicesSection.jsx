@@ -8,9 +8,9 @@ const services = [
     title: 'AI Automation',
     description: 'Autonomous LLM-driven workflows that handle data entry, research, and communication without human intervention.',
     features: ['n8n & Make.com', 'OpenAI / Claude', 'Custom AI Agents'],
-    color: '#6EE7B7',
-    bg: 'rgba(110, 231, 183, 0.05)',
-    border: 'rgba(110, 231, 183, 0.15)',
+    color: 'var(--accent)',
+    bg: 'color-mix(in sRGB, var(--accent) 8%, transparent)',
+    border: 'color-mix(in sRGB, var(--accent) 20%, transparent)',
   },
   {
     id: 'integration',
@@ -18,9 +18,9 @@ const services = [
     title: 'Systems Integration',
     description: 'Connecting your favorite tools like Slack, Notion, HubSpot, and Salesforce into one cohesive automated ecosystem.',
     features: ['API Integrations', 'CRM Sync', 'Webhook Pipelines'],
-    color: '#8B7FD1',
-    bg: 'rgba(139, 127, 209, 0.05)',
-    border: 'rgba(139, 127, 209, 0.15)',
+    color: 'var(--accent-muted)',
+    bg: 'color-mix(in sRGB, var(--accent-muted) 8%, transparent)',
+    border: 'color-mix(in sRGB, var(--accent-muted) 20%, transparent)',
   },
   {
     id: 'webdev',
@@ -28,9 +28,9 @@ const services = [
     title: 'Web Development',
     description: 'Blazing-fast Next.js & React applications optimized for performance, SEO, and conversion — built to impress.',
     features: ['Next.js 15', 'TypeScript', 'Supabase Backend'],
-    color: '#6EE7B7',
-    bg: 'rgba(110, 231, 183, 0.05)',
-    border: 'rgba(110, 231, 183, 0.15)',
+    color: 'var(--accent)',
+    bg: 'color-mix(in sRGB, var(--accent) 8%, transparent)',
+    border: 'color-mix(in sRGB, var(--accent) 20%, transparent)',
   },
   {
     id: 'consulting',
@@ -38,9 +38,9 @@ const services = [
     title: 'Business Systems',
     description: 'End-to-end digital transformation consulting. I audit your workflows and design an AI-first system architecture.',
     features: ['System Audit', 'ROI Analysis', 'Roadmap Planning'],
-    color: '#8B7FD1',
-    bg: 'rgba(139, 127, 209, 0.05)',
-    border: 'rgba(139, 127, 209, 0.15)',
+    color: 'var(--accent-muted)',
+    bg: 'color-mix(in sRGB, var(--accent-muted) 8%, transparent)',
+    border: 'color-mix(in sRGB, var(--accent-muted) 20%, transparent)',
   },
 ]
 
@@ -56,7 +56,7 @@ const cardVariants = {
 
 export function ServicesSection() {
   return (
-    <section id="services" className="section-padding bg-zinc-950 border-t border-white/5">
+    <section id="services" className="section-padding bg-transparent border-t border-zinc-200 dark:border-white/5">
       <div className="container-max">
         {/* Header */}
         <motion.div
@@ -67,7 +67,7 @@ export function ServicesSection() {
           className="text-center mb-16 space-y-4"
         >
           <div className="section-label mx-auto w-fit">Core Expertise</div>
-          <h2 className="text-[clamp(28px,4vw,40px)] font-bold tracking-tight text-white">
+          <h2 className="text-[clamp(28px,4vw,40px)] font-bold tracking-tight text-brand-primary">
             Everything You Need to{' '}
             <span className="electric-gradient-text">Scale with AI</span>
           </h2>
@@ -89,7 +89,7 @@ export function ServicesSection() {
               key={service.id}
               variants={cardVariants}
               whileHover={{ y: -8, transition: { duration: 0.25 } }}
-              className="glass-card rounded-2xl p-7 flex flex-col gap-5 group relative overflow-hidden border border-white/10 bg-zinc-900/40"
+              className="glass-card rounded-2xl p-7 flex flex-col gap-5 group relative overflow-hidden border border-zinc-200 dark:border-white/10"
             >
               {/* Glow on hover */}
               <div
@@ -107,12 +107,12 @@ export function ServicesSection() {
 
               {/* Content */}
               <div className="relative space-y-3 flex-1">
-                <h3 className="text-xl font-bold text-white">{service.title}</h3>
+                <h3 className="text-xl font-bold text-brand-primary">{service.title}</h3>
                 <p className="text-zinc-300 text-sm leading-relaxed">{service.description}</p>
               </div>
 
               {/* Features */}
-              <div className="relative space-y-2 border-t border-white/10 pt-4">
+              <div className="relative space-y-2 border-t border-zinc-200 dark:border-white/10 pt-4">
                 {service.features.map((feature) => (
                   <div key={feature} className="flex items-center gap-2">
                     <CheckCircle2 size={14} style={{ color: service.color }} className="flex-shrink-0" />

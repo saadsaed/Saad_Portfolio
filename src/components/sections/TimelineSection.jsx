@@ -17,7 +17,7 @@ export function TimelineSection() {
   const [activeStep, setActiveStep] = useState(null)
 
   return (
-    <section id="process" className="section-padding bg-zinc-950 overflow-hidden border-t border-white/5">
+    <section id="process" className="section-padding bg-transparent overflow-hidden border-t border-zinc-200 dark:border-white/5">
       <div className="container-max">
         {/* Header */}
         <motion.div
@@ -28,7 +28,7 @@ export function TimelineSection() {
           className="text-center mb-16 space-y-4"
         >
           <div className="section-label mx-auto w-fit">How I Work</div>
-          <h2 className="text-[clamp(28px,4vw,40px)] font-bold tracking-tight text-white">
+          <h2 className="text-[clamp(28px,4vw,40px)] font-bold tracking-tight text-brand-primary">
             My <span className="electric-gradient-text">Proven Process</span>
           </h2>
           <p className="text-zinc-300 text-lg max-w-2xl mx-auto">
@@ -39,7 +39,7 @@ export function TimelineSection() {
         {/* Desktop Timeline (horizontal) */}
         <div className="hidden lg:block relative">
           {/* Connector line */}
-          <div className="absolute top-8 left-0 right-0 h-0.5 bg-white/10">
+          <div className="absolute top-8 left-0 right-0 h-0.5 bg-zinc-200 dark:bg-white/10">
             <motion.div
               initial={{ width: 0 }}
               whileInView={{ width: '100%' }}
@@ -72,7 +72,7 @@ export function TimelineSection() {
                 >
                   <step.icon size={22} strokeWidth={1.8} />
                   <div
-                    className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-zinc-900 border-2 flex items-center justify-center font-mono text-[9px] font-bold"
+                    className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[var(--secondary)] border-2 flex items-center justify-center font-mono text-[9px] font-bold"
                     style={{ borderColor: step.color, color: step.color }}
                   >
                     {step.id}
@@ -81,7 +81,7 @@ export function TimelineSection() {
 
                 {/* Label */}
                 <div>
-                  <h4 className="font-bold text-white group-hover:text-[var(--accent)] transition-colors text-sm">{step.title}</h4>
+                  <h4 className="font-bold text-brand-primary group-hover:text-[var(--accent)] transition-colors text-sm">{step.title}</h4>
                   <div className="font-mono text-[9px] text-zinc-500 uppercase tracking-wider mt-0.5">{step.duration}</div>
                 </div>
 
@@ -90,7 +90,7 @@ export function TimelineSection() {
                   <motion.div
                     initial={{ opacity: 0, y: -10 }}
                     animate={{ opacity: 1, y: 0 }}
-                    className="glass-card rounded-xl p-3 text-left w-full border border-white/10 bg-zinc-900/60"
+                    className="glass-card rounded-xl p-3 text-left w-full border border-zinc-200 dark:border-white/10 bg-transparent"
                     style={{ borderColor: `${step.color}30` }}
                   >
                     <p className="text-[11px] text-zinc-300 leading-relaxed mb-2">{step.description}</p>
@@ -107,7 +107,7 @@ export function TimelineSection() {
         {/* Mobile Timeline (vertical) */}
         <div className="lg:hidden relative">
           {/* Vertical line */}
-          <div className="absolute left-6 top-0 bottom-0 w-0.5 bg-white/10">
+          <div className="absolute left-6 top-0 bottom-0 w-0.5 bg-zinc-200 dark:bg-white/10">
             <motion.div
               initial={{ height: 0 }}
               whileInView={{ height: '100%' }}
@@ -135,11 +135,11 @@ export function TimelineSection() {
                 </div>
 
                 <div
-                  className="glass-card rounded-2xl p-4 flex-1 cursor-pointer border border-white/10 bg-zinc-900/40"
+                  className="glass-card rounded-2xl p-4 flex-1 cursor-pointer border border-zinc-200 dark:border-white/10 bg-transparent"
                   onClick={() => setActiveStep(activeStep === step.id ? null : step.id)}
                 >
                   <div className="flex items-center justify-between mb-1">
-                    <h4 className="font-bold text-white text-sm">{step.title}</h4>
+                    <h4 className="font-bold text-brand-primary text-sm">{step.title}</h4>
                     <span className="font-mono text-[10px] text-zinc-500 uppercase">{step.duration}</span>
                   </div>
                   <p className="text-sm text-zinc-300 leading-relaxed">{step.description}</p>
@@ -147,7 +147,7 @@ export function TimelineSection() {
                     <motion.div
                       initial={{ opacity: 0 }}
                       animate={{ opacity: 1 }}
-                      className="mt-3 pt-3 border-t border-white/10"
+                      className="mt-3 pt-3 border-t border-zinc-200 dark:border-white/10"
                     >
                       <span className="font-mono text-xs font-semibold uppercase tracking-wider" style={{ color: step.color }}>
                         ✓ Output: {step.output}

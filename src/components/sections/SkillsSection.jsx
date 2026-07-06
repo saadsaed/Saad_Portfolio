@@ -17,7 +17,7 @@ const skills = [
 
 export function SkillsSection() {
   return (
-    <section id="stack" className="section-padding bg-zinc-950">
+    <section id="stack" className="section-padding bg-transparent">
       <div className="container-max">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           {/* Left: Info */}
@@ -29,7 +29,7 @@ export function SkillsSection() {
             className="lg:col-span-4 space-y-6"
           >
             <div className="section-label w-fit">Tech Stack</div>
-            <h2 className="text-[clamp(28px,3.5vw,40px)] font-bold tracking-tight text-white">
+            <h2 className="text-[clamp(28px,3.5vw,40px)] font-bold tracking-tight text-brand-primary">
               Tools I Master
             </h2>
             <p className="text-zinc-300 leading-relaxed">
@@ -42,7 +42,7 @@ export function SkillsSection() {
                 { dot: 'var(--accent)', label: 'AI & Automation' },
                 { dot: 'var(--accent-muted)', label: 'Frontend Development' },
                 { dot: '#F97316', label: 'Data & Backend API' },
-                { dot: '#FFFFFF', label: 'Tools & Version Control' },
+                { dot: 'var(--primary)', label: 'Tools & Version Control' },
               ].map((item) => (
                 <div key={item.label} className="flex items-center gap-3">
                   <div className="w-2.5 h-2.5 rounded-full flex-shrink-0" style={{ background: item.dot }} />
@@ -81,8 +81,8 @@ export function SkillsSection() {
                 </div>
                 {/* Label + bar */}
                 <div className="flex-1 min-w-0">
-                  <div className="font-semibold text-white text-sm truncate">{skill.label}</div>
-                  <div className="mt-1.5 h-1 bg-white/10 rounded-full overflow-hidden">
+                  <div className="font-semibold text-brand-primary text-sm truncate">{skill.label}</div>
+                  <div className="mt-1.5 h-1 bg-zinc-200 dark:bg-white/10 rounded-full overflow-hidden">
                     <motion.div
                       initial={{ width: 0 }}
                       whileInView={{ width: `${skill.level}%` }}

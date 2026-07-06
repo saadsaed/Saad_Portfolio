@@ -33,13 +33,13 @@ function FloatingCard({ card, springX, springY }) {
       }}
     >
       <div
-        className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl backdrop-blur-xl border border-white/10 shadow-[0_8px_24px_rgba(0,0,0,0.2)] cursor-default"
-        style={{ background: 'rgba(24, 24, 27, 0.82)' }}
+        className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl backdrop-blur-xl border border-zinc-200 dark:border-white/10 shadow-[0_8px_24px_rgba(0,0,0,0.1)] dark:shadow-[0_8px_24px_rgba(0,0,0,0.3)] cursor-default"
+        style={{ background: 'color-mix(in sRGB, var(--secondary) 85%, transparent)' }}
       >
         <div className={`w-8 h-8 rounded-lg bg-gradient-to-br ${card.bg} flex items-center justify-center text-white font-bold text-xs shadow-sm flex-shrink-0`}>
           {card.letter}
         </div>
-        <span className="text-[13px] font-semibold text-[#131b2e] whitespace-nowrap">{card.label}</span>
+        <span className="text-[13px] font-semibold text-brand-primary whitespace-nowrap">{card.label}</span>
         <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 flex-shrink-0" />
       </div>
     </motion.div>
@@ -91,13 +91,13 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-4 py-2 bg-secondary/80 backdrop-blur-lg border border-white/10 rounded-full shadow-sm"
+            className="inline-flex items-center gap-2 px-4 py-2 bg-[color-mix(in_sRGB,var(--secondary)_80%,transparent)] backdrop-blur-lg border border-zinc-200 dark:border-white/10 rounded-full shadow-sm"
           >
             <span className="relative flex h-2.5 w-2.5">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
             </span>
-            <span className="font-mono text-[13px] font-semibold text-white tracking-wide uppercase">
+            <span className="font-mono text-[13px] font-semibold text-brand-primary tracking-wide uppercase">
               Available for Hire
             </span>
           </motion.div>
@@ -107,7 +107,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="text-[clamp(36px,5.5vw,64px)] font-bold leading-[1.1] tracking-[-0.04em] text-white"
+            className="text-[clamp(36px,5.5vw,64px)] font-bold leading-[1.1] tracking-[-0.04em] text-brand-primary"
           >
             Building Real Automation,{' '}
             <span className="electric-gradient-text">One System</span>{' '}
@@ -119,7 +119,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-lg text-zinc-300 leading-relaxed max-w-xl"
+            className="text-lg text-zinc-400 leading-relaxed max-w-xl"
           >
             AI Automation Developer &amp; Full-Stack Engineer. I design and ship working AI-driven workflows — from auto-publishing pipelines to WhatsApp order bots — using Python, n8n, Make.com, and modern web stacks.
           </motion.p>
@@ -179,15 +179,15 @@ export function HeroSection() {
               {['#004ac6', '#712ae2', '#005e6e', '#f59e0b'].map((color, i) => (
                 <div
                   key={i}
-                  className="w-8 h-8 rounded-full border-2 border-white flex items-center justify-center text-white text-xs font-bold"
+                  className="w-8 h-8 rounded-full border-2 border-zinc-200 dark:border-white flex items-center justify-center text-white text-xs font-bold"
                   style={{ background: color, zIndex: 4 - i }}
                 >
                   {['T', 'A', 'M', 'J'][i]}
                 </div>
               ))}
             </div>
-            <p className="text-sm text-[#434655]">
-              <span className="font-semibold text-[#131b2e]">25+ clients</span> trust me to automate their workflows
+            <p className="text-sm text-zinc-450">
+              <span className="font-semibold text-brand-primary">25+ clients</span> trust me to automate their workflows
             </p>
           </motion.div>
         </div>
@@ -201,10 +201,10 @@ export function HeroSection() {
             transition={{ duration: 0.8, delay: 0.3 }}
             className="absolute inset-8 rounded-3xl overflow-hidden"
             style={{
-              background: 'linear-gradient(135deg, rgba(255,255,255,0.6) 0%, rgba(234,237,255,0.4) 100%)',
+              background: 'linear-gradient(135deg, color-mix(in sRGB, var(--secondary) 60%, transparent) 0%, color-mix(in sRGB, var(--background) 40%, transparent) 100%)',
               backdropFilter: 'blur(20px)',
-              border: '1px solid rgba(255,255,255,0.9)',
-              boxShadow: '0 20px 60px rgba(0,74,198,0.12), inset 0 1px 0 rgba(255,255,255,0.8)',
+              border: '1px solid color-mix(in sRGB, var(--primary) 10%, transparent)',
+              boxShadow: '0 20px 60px color-mix(in sRGB, var(--primary) 8%, transparent)',
             }}
           >
             {/* Spline 3D Interactive Scene */}

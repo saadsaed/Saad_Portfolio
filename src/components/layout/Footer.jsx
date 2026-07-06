@@ -66,7 +66,7 @@ export function Footer() {
   }
 
   return (
-    <footer className="bg-[#131b2e] text-white">
+    <footer className="bg-[var(--secondary)] text-brand-primary border-t border-zinc-200 dark:border-white/5 transition-colors">
       {/* Top section */}
       <div className="max-w-[1280px] mx-auto px-6 pt-16 pb-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
@@ -76,7 +76,7 @@ export function Footer() {
               <img
                 src="/logo.svg"
                 alt="AI.ENGINEER Logo"
-                className="h-10 w-auto object-contain"
+                className="h-10 w-auto object-contain filter dark:brightness-100 brightness-0 dark:invert-0 invert"
               />
             </div>
             <p className="text-[#c3c6d7] text-sm leading-relaxed max-w-xs">
@@ -91,7 +91,7 @@ export function Footer() {
                   target={social.href.startsWith('http') ? '_blank' : undefined}
                   rel={social.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                   aria-label={social.label}
-                  className="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-[#c3c6d7] hover:text-white transition-all duration-200 hover:-translate-y-0.5"
+                  className="w-9 h-9 rounded-lg bg-zinc-100 dark:bg-white/10 hover:bg-zinc-200 dark:hover:bg-white/20 flex items-center justify-center text-zinc-450 hover:text-brand-primary border border-zinc-200 dark:border-white/10 transition-all duration-200 hover:-translate-y-0.5"
                 >
                   <social.Icon />
                 </a>
@@ -113,7 +113,7 @@ export function Footer() {
                       target={link.external ? '_blank' : undefined}
                       rel={link.external ? 'noopener noreferrer' : undefined}
                       onClick={(e) => handleNavClick(e, link.href)}
-                      className="text-sm text-[#c3c6d7] hover:text-white transition-colors duration-200"
+                      className="text-sm text-[#c3c6d7] hover:text-brand-primary transition-colors duration-200"
                     >
                       {link.label}
                     </a>
@@ -126,14 +126,14 @@ export function Footer() {
       </div>
 
       {/* Bottom bar */}
-      <div className="border-t border-white/10">
+      <div className="border-t border-zinc-200 dark:border-white/10">
         <div className="max-w-[1280px] mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="font-mono text-xs text-[#737686]">
             © {new Date().getFullYear()} AI.ENGINEER. Built with precision &amp; passion.
           </p>
           <div className="flex items-center gap-6">
-            <a href="/privacy" className="font-mono text-xs text-[#737686] hover:text-white transition-colors">Privacy</a>
-            <a href="/terms" className="font-mono text-xs text-[#737686] hover:text-white transition-colors">Terms</a>
+            <a href="/privacy" className="font-mono text-xs text-[#737686] hover:text-brand-primary transition-colors">Privacy</a>
+            <a href="/terms" className="font-mono text-xs text-[#737686] hover:text-brand-primary transition-colors">Terms</a>
           </div>
         </div>
       </div>

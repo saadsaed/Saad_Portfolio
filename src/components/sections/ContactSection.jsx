@@ -76,7 +76,7 @@ export function ContactSection() {
   }
 
   return (
-    <section id="contact" className="section-padding relative overflow-hidden bg-zinc-950">
+    <section id="contact" className="section-padding relative overflow-hidden bg-transparent">
       {/* Background */}
       <div className="absolute inset-0 pointer-events-none"
         style={{ background: 'linear-gradient(160deg, var(--background) 0%, var(--secondary) 50%, var(--background) 100%)' }} />
@@ -93,7 +93,7 @@ export function ContactSection() {
           className="text-center mb-14 space-y-4"
         >
           <div className="section-label mx-auto w-fit">Get In Touch</div>
-          <h2 className="text-[clamp(28px,4vw,40px)] font-bold tracking-tight text-white">
+          <h2 className="text-[clamp(28px,4vw,40px)] font-bold tracking-tight text-brand-primary">
             Let's <span className="electric-gradient-text">Automate</span> Your Business
           </h2>
           <p className="text-zinc-300 text-lg max-w-xl mx-auto">
@@ -111,42 +111,41 @@ export function ContactSection() {
             className="space-y-6"
           >
             {/* Quick info */}
-            <div className="glass-card rounded-2xl p-6 space-y-4 border border-white/10 bg-zinc-900/40">
-              <h3 className="font-bold text-white">Quick Info</h3>
+            <div className="glass-card rounded-2xl p-6 space-y-4 border border-zinc-200 dark:border-white/10 bg-transparent">
+              <h3 className="font-bold text-brand-primary">Quick Info</h3>
               {[
                 { icon: Clock, label: 'Response Time', value: 'Within 24 hours' },
                 { icon: MapPin, label: 'Available', value: 'Worldwide (Remote)' },
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-3">
                   <div className="w-9 h-9 rounded-lg bg-[rgba(110,231,183,0.08)] flex items-center justify-center flex-shrink-0">
-                    <item.icon size={16} className="text-[#6EE7B7]" />
+                    <item.icon size={16} className="text-[var(--accent)]" />
                   </div>
                   <div>
                     <div className="font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-500">{item.label}</div>
-                    <div className="font-semibold text-white text-sm mt-0.5">{item.value}</div>
+                    <div className="font-semibold text-brand-primary text-sm mt-0.5">{item.value}</div>
                   </div>
                 </div>
               ))}
             </div>
 
             {/* Social links */}
-            <div className="glass-card rounded-2xl p-6 space-y-4 border border-white/10 bg-zinc-900/40">
-              <h3 className="font-bold text-white">Connect With Me</h3>
+            <div className="glass-card rounded-2xl p-6 space-y-4 border border-zinc-200 dark:border-white/10 bg-transparent">
+              <h3 className="font-bold text-brand-primary">Connect With Me</h3>
               {socials.map((social) => (
                 <a
                   key={social.label}
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-3 group p-2 -m-2 rounded-xl hover:bg-white/5 transition-colors"
+                  className="flex items-center gap-3 group p-2 -m-2 rounded-xl hover:bg-zinc-100 dark:hover:bg-white/5 transition-colors"
                 >
                   <div
-                    className="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0 transition-transform group-hover:scale-110"
-                    style={{ background: 'rgba(255, 255, 255, 0.05)', border: '1px solid rgba(255, 255, 255, 0.1)' }}
+                    className="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0 transition-transform group-hover:scale-110 bg-zinc-100 dark:bg-white/5 border border-zinc-200 dark:border-white/10"
                   >
                     <social.icon size={18} style={{ color: 'var(--accent)' }} />
                   </div>
-                  <span className="font-semibold text-zinc-300 text-sm group-hover:text-white transition-colors">{social.label}</span>
+                  <span className="font-semibold text-zinc-450 group-hover:text-brand-primary transition-colors">{social.label}</span>
                 </a>
               ))}
             </div>
@@ -160,7 +159,7 @@ export function ContactSection() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="lg:col-span-2"
           >
-            <div className="glass-card rounded-3xl p-8 relative overflow-hidden border border-white/10 bg-zinc-900/40">
+            <div className="glass-card rounded-3xl p-8 relative overflow-hidden border border-zinc-200 dark:border-white/10 bg-transparent">
               {/* Gradient border top */}
               <div className="absolute top-0 left-0 right-0 h-0.5 electric-gradient" />
 
@@ -173,15 +172,15 @@ export function ContactSection() {
                     className="py-12 text-center space-y-4"
                   >
                     <div className="w-20 h-20 rounded-full bg-emerald-950/30 border-2 border-emerald-500/30 flex items-center justify-center mx-auto">
-                      <CheckCircle2 size={40} className="text-[#6EE7B7]" />
+                      <CheckCircle2 size={40} className="text-[var(--accent)]" />
                     </div>
-                    <h3 className="text-2xl font-bold text-white">Message Sent! 🎉</h3>
+                    <h3 className="text-2xl font-bold text-brand-primary">Message Sent! 🎉</h3>
                     <p className="text-zinc-300">
                       Thanks for reaching out. I'll review your project and get back to you within 24 hours with a custom plan.
                     </p>
                     <button
                       onClick={() => setIsSubmitted(false)}
-                      className="btn-glass py-2.5 px-6 text-sm border border-white/10 text-white rounded-xl bg-white/5 hover:bg-white/10 transition-colors"
+                      className="btn-glass py-2.5 px-6 text-sm border border-zinc-200 dark:border-white/10 text-brand-primary rounded-xl bg-zinc-100 dark:bg-white/5 hover:bg-zinc-200 dark:hover:bg-white/10 transition-colors"
                     >
                       Send Another Message
                     </button>

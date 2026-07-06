@@ -8,9 +8,9 @@ const certifications = [
     title: 'Intro to SQL',
     issuer: 'Sololearn',
     date: 'Verified Certificate',
-    color: '#6EE7B7',
-    bg: 'rgba(110, 231, 183, 0.05)',
-    border: 'rgba(110, 231, 183, 0.15)',
+    color: 'var(--accent)',
+    bg: 'color-mix(in sRGB, var(--accent) 8%, transparent)',
+    border: 'color-mix(in sRGB, var(--accent) 20%, transparent)',
   },
   {
     id: 'data-foundations',
@@ -18,9 +18,9 @@ const certifications = [
     title: 'Data Foundations',
     issuer: 'Google / Coursera',
     date: 'Verified Certificate',
-    color: '#8B7FD1',
-    bg: 'rgba(139, 127, 209, 0.05)',
-    border: 'rgba(139, 127, 209, 0.15)',
+    color: 'var(--accent-muted)',
+    bg: 'color-mix(in sRGB, var(--accent-muted) 8%, transparent)',
+    border: 'color-mix(in sRGB, var(--accent-muted) 20%, transparent)',
   },
   {
     id: 'excel',
@@ -28,15 +28,15 @@ const certifications = [
     title: 'Excel Skills for Business',
     issuer: 'Coursera',
     date: 'Verified Certificate',
-    color: '#F97316',
-    bg: 'rgba(249, 115, 22, 0.05)',
-    border: 'rgba(249, 115, 22, 0.15)',
+    color: 'var(--accent-orange)',
+    bg: 'color-mix(in sRGB, var(--accent-orange) 8%, transparent)',
+    border: 'color-mix(in sRGB, var(--accent-orange) 20%, transparent)',
   },
 ]
 
 export function ResultsSection() {
   return (
-    <section id="results" className="section-padding bg-zinc-950 relative overflow-hidden border-t border-white/5">
+    <section id="results" className="section-padding bg-transparent relative overflow-hidden border-t border-zinc-200 dark:border-white/5">
       {/* Background Subtle Art */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full opacity-10"
@@ -54,10 +54,10 @@ export function ResultsSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16 space-y-4"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-zinc-200 dark:border-white/10 bg-zinc-100 dark:bg-white/5 backdrop-blur-sm">
             <span className="font-mono text-xs font-semibold tracking-widest uppercase text-zinc-400">Proof of Work</span>
           </div>
-          <h2 className="text-[clamp(28px,4vw,40px)] font-bold text-white tracking-tight">
+          <h2 className="text-[clamp(28px,4vw,40px)] font-bold text-brand-primary tracking-tight">
             Certifications &amp;{' '}
             <span className="electric-gradient-text">Credentials</span>
           </h2>
@@ -76,7 +76,7 @@ export function ResultsSection() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
               whileHover={{ y: -6, transition: { duration: 0.2 } }}
-              className="rounded-2xl p-6 border border-white/10 bg-zinc-900/40 relative overflow-hidden group flex flex-col items-center text-center"
+              className="glass-card rounded-2xl p-6 border border-zinc-200 dark:border-white/10 bg-transparent relative overflow-hidden group flex flex-col items-center text-center"
             >
               {/* Hover glow */}
               <div
@@ -93,9 +93,9 @@ export function ResultsSection() {
               </div>
 
               {/* Certificate Details */}
-              <h3 className="relative font-bold text-white text-lg mb-1 leading-snug">{cert.title}</h3>
+              <h3 className="relative font-bold text-brand-primary text-lg mb-1 leading-snug">{cert.title}</h3>
               <p className="relative font-semibold text-zinc-400 text-sm mb-3">{cert.issuer}</p>
-              <div className="relative font-mono text-[10px] uppercase tracking-wider text-zinc-500 bg-white/5 border border-white/10 px-2.5 py-1 rounded-full">
+              <div className="relative font-mono text-[10px] uppercase tracking-wider text-zinc-500 bg-zinc-100 dark:bg-white/5 border border-zinc-200 dark:border-white/10 px-2.5 py-1 rounded-full">
                 {cert.date}
               </div>
 

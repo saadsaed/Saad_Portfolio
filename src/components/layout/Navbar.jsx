@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X, Zap } from 'lucide-react'
+import { Menu, X, Zap, Sun, Moon } from 'lucide-react'
+import { useTheme } from '@/context/ThemeContext'
 
 const navLinks = [
   { href: '#work', label: 'Work' },
@@ -14,6 +15,7 @@ export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [activeLink, setActiveLink] = useState('')
+  const { theme, toggleTheme } = useTheme()
 
   useEffect(() => {
     const handleScroll = () => {
@@ -45,7 +47,7 @@ export function Navbar() {
       transition={{ duration: 0.6, ease: [0.4, 0, 0.2, 1] }}
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-[rgba(250,248,255,0.85)] backdrop-blur-[24px] border-b border-[rgba(195,198,215,0.4)] shadow-[0_4px_24px_rgba(15,23,42,0.06)]'
+          ? 'bg-[rgba(250,248,255,0.85)] dark:bg-[rgba(11,11,12,0.85)] backdrop-blur-[24px] border-b border-[rgba(195,198,215,0.4)] dark:border-[rgba(255,255,255,0.08)] shadow-[0_4px_24px_rgba(15,23,42,0.06)] dark:shadow-[0_4px_24px_rgba(0,0,0,0.3)]'
           : 'bg-transparent'
       }`}
     >
@@ -59,7 +61,7 @@ export function Navbar() {
           <img
             src="/logo.svg"
             alt="AI.ENGINEER Logo"
-            className="h-10 w-auto object-contain group-hover:scale-105 transition-transform"
+            className="h-10 w-auto object-contain group-hover:scale-105 transition-transform filter dark:brightness-100 brightness-0 dark:invert-0 invert"
           />
         </a>
 
@@ -72,10 +74,10 @@ export function Navbar() {
               onClick={(e) => handleNavClick(e, link.href)}
               className={`relative text-sm font-medium transition-colors duration-200 ${
                 activeLink === link.href
-                  ? 'text-[#3B82F6]'
+                  ? 'text-brand-tertiary'
                   : isScrolled
-                    ? 'text-black hover:text-[#3B82F6]'
-                    : 'text-white/80 hover:text-white'
+                    ? 'text-zinc-800 dark:text-zinc-200 hover:text-brand-tertiary'
+                    : 'text-zinc-800 dark:text-white/80 hover:text-brand-primary dark:hover:text-white'
               }`}
             >
               {link.label}
@@ -91,6 +93,19 @@ export function Navbar() {
 
         {/* CTA + Hamburger */}
         <div className="flex items-center gap-4">
+          {/* Theme Toggle */}
+          <button
+            onClick={toggleTheme}
+            className="w-10 h-10 flex items-center justify-center rounded-xl glass-card hover:scale-105 transition-transform cursor-pointer"
+            aria-label="Toggle theme"
+          >
+            {theme === 'dark' ? (
+              <Sun size={18} className="text-amber-400" />
+            ) : (
+              <Moon size={18} className="text-indigo-600" />
+            )}
+          </button>
+
           <a
             href="#contact"
             onClick={(e) => handleNavClick(e, '#contact')}
@@ -116,7 +131,7 @@ export function Navbar() {
                   exit={{ rotate: 90, opacity: 0 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <X size={20} className={isScrolled ? 'text-black' : 'text-white'} />
+                  <X size={20} className="text-zinc-800 dark:text-zinc-200" />
                 </motion.div>
               ) : (
                 <motion.div
@@ -126,7 +141,7 @@ export function Navbar() {
                   exit={{ rotate: -90, opacity: 0 }}
                   transition={{ duration: 0.2 }}
                 >
-                  <Menu size={20} className={isScrolled ? 'text-black' : 'text-white'} />
+                  <Menu size={20} className="text-zinc-800 dark:text-zinc-200" />
                 </motion.div>
               )}
             </AnimatePresence>
@@ -142,7 +157,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3, ease: [0.4, 0, 0.2, 1] }}
-            className="md:hidden border-t border-[rgba(195,198,215,0.4)] bg-[rgba(250,248,255,0.95)] backdrop-blur-[24px] overflow-hidden"
+            className="md:hidden border-t border-[rgba(195,198,215,0.4)] dark:border-[rgba(255,255,255,0.08)] bg-[rgba(250,248,255,0.95)] dark:bg-[rgba(11,11,12,0.95)] backdrop-blur-[24px] overflow-hidden"
           >
             <div className="px-6 py-6 flex flex-col gap-4">
               {navLinks.map((link, i) => (
@@ -153,7 +168,7 @@ export function Navbar() {
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: i * 0.06 }}
-                  className="text-base font-semibold text-black hover:text-[#3B82F6] py-2 border-b border-[rgba(195,198,215,0.3)] transition-colors"
+                  className="text-base font-semibold text-zinc-800 dark:text-zinc-200 hover:text-brand-tertiary py-2 border-b border-[rgba(195,198,215,0.3)] dark:border-white/5 transition-colors"
                 >
                   {link.label}
                 </motion.a>

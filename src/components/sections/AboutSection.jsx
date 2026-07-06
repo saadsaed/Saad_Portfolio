@@ -11,7 +11,7 @@ const highlights = [
 
 export function AboutSection() {
   return (
-    <section id="about" className="section-padding bg-zinc-950">
+    <section id="about" className="section-padding bg-transparent">
       <div className="container-max">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Left: Content */}
@@ -23,7 +23,7 @@ export function AboutSection() {
             className="space-y-7"
           >
             <div className="section-label w-fit">About Me</div>
-            <h2 className="text-[clamp(28px,4vw,40px)] font-bold tracking-tight text-white leading-[1.2]">
+            <h2 className="text-[clamp(28px,4vw,40px)] font-bold tracking-tight text-brand-primary leading-[1.2]">
               Building Real{' '}
               <span className="electric-gradient-text">Automation</span>
               <br />not just talking AI
@@ -40,7 +40,7 @@ export function AboutSection() {
               {highlights.map((item) => (
                 <div key={item.text} className="flex items-start gap-3">
                   <div className="w-8 h-8 rounded-lg bg-[rgba(110,231,183,0.08)] flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <item.icon size={16} className="text-[#6EE7B7]" />
+                    <item.icon size={16} className="text-[var(--accent)]" />
                   </div>
                   <span className="text-zinc-200 font-medium text-sm leading-relaxed">{item.text}</span>
                 </div>
@@ -48,7 +48,7 @@ export function AboutSection() {
             </div>
 
             {/* Stats */}
-            <div className="grid grid-cols-2 gap-6 pt-6 border-t border-white/10">
+            <div className="grid grid-cols-2 gap-6 pt-6 border-t border-zinc-200 dark:border-white/10">
               {[
                 { target: 2, suffix: '', label: 'Projects Deployed' },
                 { target: 2, suffix: '', label: 'No-Code Platforms (n8n, Make)' },
@@ -56,7 +56,7 @@ export function AboutSection() {
                 { target: 100, suffix: '%', label: 'Manual Posting Eliminated' },
               ].map((stat) => (
                 <div key={stat.label}>
-                  <div className="text-[clamp(28px,4vw,40px)] font-bold leading-none text-white">
+                  <div className="text-[clamp(28px,4vw,40px)] font-bold leading-none text-brand-primary">
                     <AnimatedCounter
                       target={stat.target}
                       suffix={stat.suffix}
@@ -122,13 +122,13 @@ export function AboutSection() {
             </div>
 
             {/* Floating badge */}
-            <div className="absolute -bottom-4 -right-4 glass-card rounded-2xl px-4 py-3 shadow-lg border border-white/10">
+            <div className="absolute -bottom-4 -right-4 glass-card rounded-2xl px-4 py-3 shadow-lg border border-zinc-200 dark:border-white/10">
               <div className="flex items-center gap-2.5">
                 <div className="w-10 h-10 electric-gradient rounded-xl flex items-center justify-center">
                   <Cpu size={18} className="text-black" />
                 </div>
                 <div>
-                  <div className="font-bold text-white text-sm">AI Engineer</div>
+                  <div className="font-bold text-brand-primary text-sm">AI Engineer</div>
                   <div className="font-mono text-[10px] text-zinc-400 uppercase tracking-wider">Full Stack + Automation</div>
                 </div>
               </div>
