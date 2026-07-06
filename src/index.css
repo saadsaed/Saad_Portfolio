@@ -6,7 +6,7 @@
   --background: #FAFAFA;
   --primary: #09090B;
   --secondary: #FFFFFF;
-  --accent: #059669;
+  --accent: #1C4B81;
   --accent-muted: #6366F1;
   --accent-orange: #D97706;
 }
@@ -17,7 +17,7 @@
   --background: #0B0B0C;
   --primary: #FFFFFF;
   --secondary: #18181B;
-  --accent: #6EE7B7;
+  --accent: #3B82F6;
   --accent-muted: #8B7FD1;
   --accent-orange: #F97316;
 }
@@ -68,8 +68,8 @@
   }
 
   @keyframes glowPulse {
-    from { box-shadow: 0 0 5px rgba(110, 231, 183, 0.2), 0 0 20px rgba(110, 231, 183, 0.05); }
-    to { box-shadow: 0 0 20px rgba(110, 231, 183, 0.5), 0 0 60px rgba(110, 231, 183, 0.15); }
+    from { box-shadow: 0 0 5px color-mix(in sRGB, var(--accent) 20%, transparent), 0 0 20px color-mix(in sRGB, var(--accent) 5%, transparent); }
+    to { box-shadow: 0 0 20px color-mix(in sRGB, var(--accent) 50%, transparent), 0 0 60px color-mix(in sRGB, var(--accent) 15%, transparent); }
   }
 
   @keyframes shimmer {
@@ -118,8 +118,8 @@ body {
 
 /* ── Additional Keyframes ── */
 @keyframes glowPulseKf {
-  from { box-shadow: 0 0 5px rgba(110, 231, 183, 0.2), 0 0 20px rgba(110, 231, 183, 0.05); }
-  to { box-shadow: 0 0 20px rgba(110, 231, 183, 0.5), 0 0 60px rgba(110, 231, 183, 0.15); }
+  from { box-shadow: 0 0 5px color-mix(in sRGB, var(--accent) 20%, transparent), 0 0 20px color-mix(in sRGB, var(--accent) 5%, transparent); }
+  to { box-shadow: 0 0 20px color-mix(in sRGB, var(--accent) 50%, transparent), 0 0 60px color-mix(in sRGB, var(--accent) 15%, transparent); }
 }
 
 @keyframes dash {
@@ -186,12 +186,12 @@ h1, h2, h3, h4, h5, h6 {
 .glass-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 20px 50px rgba(9, 9, 11, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.8);
-  border-color: rgba(5, 150, 105, 0.35) !important; /* Emerald for light theme hover */
+  border-color: color-mix(in sRGB, var(--accent) 35%, transparent) !important;
 }
 
 .dark .glass-card:hover {
-  box-shadow: 0 20px 50px rgba(110, 231, 183, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.08);
-  border-color: rgba(110, 231, 183, 0.4) !important;
+  box-shadow: 0 20px 50px color-mix(in sRGB, var(--accent) 15%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  border-color: color-mix(in sRGB, var(--accent) 40%, transparent) !important;
 }
 
 .glass-card-dark {
@@ -229,12 +229,12 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Glow */
 .glow-primary {
-  box-shadow: 0 0 30px rgba(5, 150, 105, 0.15);
+  box-shadow: 0 0 30px color-mix(in sRGB, var(--accent) 15%, transparent);
   animation: glowPulseKf 2s ease-in-out infinite alternate;
 }
 
 .dark .glow-primary {
-  box-shadow: 0 0 30px rgba(110, 231, 183, 0.35);
+  box-shadow: 0 0 30px color-mix(in sRGB, var(--accent) 35%, transparent);
 }
 
 /* Glow Secondary */
@@ -310,13 +310,13 @@ h1, h2, h3, h4, h5, h6 {
 
 .tech-badge:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 24px rgba(5, 150, 105, 0.1);
-  border-color: rgba(5, 150, 105, 0.25) !important;
+  box-shadow: 0 8px 24px color-mix(in sRGB, var(--accent) 10%, transparent);
+  border-color: color-mix(in sRGB, var(--accent) 25%, transparent) !important;
 }
 
 .dark .tech-badge:hover {
-  box-shadow: 0 8px 24px rgba(110, 231, 183, 0.15);
-  border-color: rgba(110, 231, 183, 0.3) !important;
+  box-shadow: 0 8px 24px color-mix(in sRGB, var(--accent) 15%, transparent);
+  border-color: color-mix(in sRGB, var(--accent) 30%, transparent) !important;
 }
 
 /* Form input */
@@ -340,12 +340,12 @@ h1, h2, h3, h4, h5, h6 {
 
 .form-input:focus {
   border-color: var(--accent) !important;
-  box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.15) !important;
+  box-shadow: 0 0 0 4px color-mix(in sRGB, var(--accent) 15%, transparent) !important;
   background: rgba(255, 255, 255, 0.95) !important;
 }
 
 .dark .form-input:focus {
-  box-shadow: 0 0 0 4px rgba(110, 231, 183, 0.15) !important;
+  box-shadow: 0 0 0 4px color-mix(in sRGB, var(--accent) 15%, transparent) !important;
   background: rgba(24, 24, 27, 0.9) !important;
 }
 
@@ -374,11 +374,11 @@ h1, h2, h3, h4, h5, h6 {
 
 .btn-primary:hover {
   transform: translateY(-2px) scale(1.02);
-  box-shadow: 0 12px 35px rgba(5, 150, 105, 0.35);
+  box-shadow: 0 12px 35px color-mix(in sRGB, var(--accent) 35%, transparent);
 }
 
 .dark .btn-primary:hover {
-  box-shadow: 0 12px 35px rgba(110, 231, 183, 0.4);
+  box-shadow: 0 12px 35px color-mix(in sRGB, var(--accent) 40%, transparent);
 }
 
 .btn-primary:active {
@@ -413,12 +413,12 @@ h1, h2, h3, h4, h5, h6 {
   background: rgba(255, 255, 255, 0.9) !important;
   border-color: var(--accent) !important;
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(5, 150, 105, 0.1);
+  box-shadow: 0 8px 24px color-mix(in sRGB, var(--accent) 10%, transparent);
 }
 
 .dark .btn-glass:hover {
   background: rgba(24, 24, 27, 0.92) !important;
-  box-shadow: 0 8px 24px rgba(110, 231, 183, 0.15);
+  box-shadow: 0 8px 24px color-mix(in sRGB, var(--accent) 15%, transparent);
 }
 
 /* Gold Button */
@@ -440,11 +440,11 @@ h1, h2, h3, h4, h5, h6 {
 
 .btn-gold:hover {
   transform: translateY(-2px) scale(1.02);
-  box-shadow: 0 12px 35px rgba(5, 150, 105, 0.35);
+  box-shadow: 0 12px 35px color-mix(in sRGB, var(--accent) 35%, transparent);
 }
 
 .dark .btn-gold:hover {
-  box-shadow: 0 12px 35px rgba(110, 231, 183, 0.4);
+  box-shadow: 0 12px 35px color-mix(in sRGB, var(--accent) 40%, transparent);
 }
 
 /* Section label */

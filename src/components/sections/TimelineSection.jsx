@@ -3,14 +3,14 @@ import { motion } from 'framer-motion'
 import { Search, Lightbulb, PenTool, Code2, Bot, TestTube2, Rocket, TrendingUp } from 'lucide-react'
 
 const steps = [
-  { id: 1, icon: Search, title: 'Discovery', description: 'Deep dive into your current systems, processes, and pain points.', duration: '1-2 days', output: 'Audit Report', color: '#6EE7B7' },
-  { id: 2, icon: Lightbulb, title: 'Analysis', description: 'Map automation opportunities and calculate ROI potential.', duration: '1 day', output: 'Opportunity Map', color: '#62DFC9' },
-  { id: 3, icon: PenTool, title: 'Solution Design', description: 'Design the AI architecture and workflow logic.', duration: '2-3 days', output: 'Technical Spec', color: '#57D7DB' },
-  { id: 4, icon: Code2, title: 'Development', description: 'Build the web apps, API integrations, and data pipelines.', duration: '1-3 weeks', output: 'Working Code', color: '#8B7FD1' },
-  { id: 5, icon: Bot, title: 'Automation Setup', description: 'Configure n8n/Make workflows and connect AI agents.', duration: '3-5 days', output: 'Live Workflows', color: '#9C7CDD' },
-  { id: 6, icon: TestTube2, title: 'Testing', description: 'UAT, edge cases, stress testing, and performance validation.', duration: '2-3 days', output: 'Test Report', color: '#AD79EA' },
-  { id: 7, icon: Rocket, title: 'Launch', description: 'Production deployment with monitoring and documentation.', duration: '1 day', output: 'Go Live! 🚀', color: '#F97316' },
-  { id: 8, icon: TrendingUp, title: 'Optimization', description: 'Monitor KPIs, iterate, and scale what works.', duration: 'Ongoing', output: 'Growth Report', color: '#FA8231' },
+  { id: 1, icon: Search, title: 'Discovery', description: 'Deep dive into your current systems, processes, and pain points.', duration: '1-2 days', output: 'Audit Report', color: 'var(--accent)' },
+  { id: 2, icon: Lightbulb, title: 'Analysis', description: 'Map automation opportunities and calculate ROI potential.', duration: '1 day', output: 'Opportunity Map', color: 'color-mix(in sRGB, var(--accent) 80%, var(--accent-muted))' },
+  { id: 3, icon: PenTool, title: 'Solution Design', description: 'Design the AI architecture and workflow logic.', duration: '2-3 days', output: 'Technical Spec', color: 'color-mix(in sRGB, var(--accent) 55%, var(--accent-muted))' },
+  { id: 4, icon: Code2, title: 'Development', description: 'Build the web apps, API integrations, and data pipelines.', duration: '1-3 weeks', output: 'Working Code', color: 'var(--accent-muted)' },
+  { id: 5, icon: Bot, title: 'Automation Setup', description: 'Configure n8n/Make workflows and connect AI agents.', duration: '3-5 days', output: 'Live Workflows', color: 'color-mix(in sRGB, var(--accent-muted) 70%, var(--accent-orange))' },
+  { id: 6, icon: TestTube2, title: 'Testing', description: 'UAT, edge cases, stress testing, and performance validation.', duration: '2-3 days', output: 'Test Report', color: 'color-mix(in sRGB, var(--accent-muted) 40%, var(--accent-orange))' },
+  { id: 7, icon: Rocket, title: 'Launch', description: 'Production deployment with monitoring and documentation.', duration: '1 day', output: 'Go Live! 🚀', color: 'var(--accent-orange)' },
+  { id: 8, icon: TrendingUp, title: 'Optimization', description: 'Monitor KPIs, iterate, and scale what works.', duration: 'Ongoing', output: 'Growth Report', color: 'color-mix(in sRGB, var(--accent-orange) 80%, var(--accent))' },
 ]
 
 export function TimelineSection() {

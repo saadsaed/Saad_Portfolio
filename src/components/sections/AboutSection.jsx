@@ -78,7 +78,7 @@ export function AboutSection() {
             className="relative group"
           >
             {/* Glow behind */}
-            <div className="absolute -inset-6 bg-gradient-to-tr from-[#6EE7B7] to-[#8B7FD1] opacity-10 blur-2xl rounded-3xl group-hover:opacity-15 transition-opacity duration-700" />
+            <div className="absolute -inset-6 bg-gradient-to-tr from-[var(--accent)] to-[var(--accent-muted)] opacity-10 blur-2xl rounded-3xl group-hover:opacity-15 transition-opacity duration-700" />
 
             {/* Main card */}
             <div className="relative glass-card rounded-3xl overflow-hidden aspect-square flex items-center justify-center">
@@ -90,9 +90,9 @@ export function AboutSection() {
                 {/* Screen glow effects */}
                 <div className="absolute inset-0">
                   <div className="absolute top-1/4 left-1/4 w-48 h-32 rounded-xl opacity-30"
-                    style={{ background: 'linear-gradient(135deg, rgba(110,231,183,0.4), rgba(139,127,209,0.2))', filter: 'blur(20px)' }} />
+                    style={{ background: 'linear-gradient(135deg, color-mix(in sRGB, var(--accent) 40%, transparent), rgba(139,127,209,0.2))', filter: 'blur(20px)' }} />
                   <div className="absolute bottom-1/4 right-1/4 w-40 h-28 rounded-xl opacity-20"
-                    style={{ background: 'linear-gradient(135deg, rgba(110,231,183,0.3), rgba(139,127,209,0.2))', filter: 'blur(16px)' }} />
+                    style={{ background: 'linear-gradient(135deg, color-mix(in sRGB, var(--accent) 30%, transparent), rgba(139,127,209,0.2))', filter: 'blur(16px)' }} />
                 </div>
                 {/* Code editor mockup */}
                 <div className="absolute inset-8 rounded-2xl border border-white/10 overflow-hidden"
@@ -105,10 +105,10 @@ export function AboutSection() {
                   </div>
                   <div className="p-4 space-y-2 font-mono text-[11px]">
                     {[
-                      { color: '#6EE7B7', text: 'const aiAgent = new Gemini({' },
+                      { color: 'var(--accent)', text: 'const aiAgent = new Gemini({' },
                       { color: '#8B7FD1', text: '  model: "gemini-1.5-pro",' },
                       { color: '#8B7FD1', text: '  temperature: 0.2,' },
-                      { color: '#6EE7B7', text: '});' },
+                      { color: 'var(--accent)', text: '});' },
                       { color: '#737686', text: '' },
                       { color: '#E4E4E7', text: 'const data = await n8n' },
                       { color: '#E4E4E7', text: '  .trigger("WhatsApp")' },

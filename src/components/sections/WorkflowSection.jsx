@@ -129,7 +129,7 @@ export function WorkflowSection() {
                 <Zap size={18} className="text-black fill-black" />
               </div>
               <div>
-                <div className="font-mono text-xs font-semibold uppercase tracking-wider text-[#6EE7B7] mb-1">Active Flow</div>
+                <div className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--accent)] mb-1">Active Flow</div>
                 <div className="font-bold text-brand-primary text-lg">{wf.title}</div>
                 <div className="text-zinc-300 text-sm mt-1">{wf.description}</div>
               </div>

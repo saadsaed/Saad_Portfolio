@@ -85,7 +85,7 @@ export function HeroSection() {
 
       <div className="max-w-[1280px] mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         {/* Left: Content */}
-        <div className="lg:col-span-7 space-y-7 relative z-10">
+        <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left space-y-7 relative z-10 order-2 lg:order-1">
           {/* Available badge */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -114,41 +114,12 @@ export function HeroSection() {
             at a Time
           </motion.h1>
 
-          {/* Subheadline */}
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-lg text-zinc-400 leading-relaxed max-w-xl"
-          >
-            AI Automation Developer &amp; Full-Stack Engineer. I design and ship working AI-driven workflows — from auto-publishing pipelines to WhatsApp order bots — using Python, n8n, Make.com, and modern web stacks.
-          </motion.p>
-
-          {/* Stats row */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            className="flex items-center gap-8 py-2"
-          >
-            {[
-              { num: '2', label: 'Production Automations Deployed' },
-              { num: '100%', label: 'Manual Posting Eliminated' },
-              { num: '24/7', label: 'Hands-Off Operation' },
-            ].map((stat) => (
-              <div key={stat.label}>
-                <div className="text-2xl font-black electric-gradient-text">{stat.num}</div>
-                <div className="font-mono text-[11px] font-semibold uppercase tracking-widest text-[#737686] mt-0.5">{stat.label}</div>
-              </div>
-            ))}
-          </motion.div>
-
           {/* CTA Buttons */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
-            className="flex flex-wrap gap-4"
+            className="flex flex-wrap gap-4 justify-center lg:justify-start w-full"
           >
             <a
               href="#work"
@@ -167,39 +138,16 @@ export function HeroSection() {
               Book a Call
             </a>
           </motion.div>
-
-          {/* Trust indicators */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.6, delay: 0.6 }}
-            className="flex items-center gap-3 pt-2"
-          >
-            <div className="flex -space-x-2">
-              {['#004ac6', '#712ae2', '#005e6e', '#f59e0b'].map((color, i) => (
-                <div
-                  key={i}
-                  className="w-8 h-8 rounded-full border-2 border-zinc-200 dark:border-white flex items-center justify-center text-white text-xs font-bold"
-                  style={{ background: color, zIndex: 4 - i }}
-                >
-                  {['T', 'A', 'M', 'J'][i]}
-                </div>
-              ))}
-            </div>
-            <p className="text-sm text-zinc-450">
-              <span className="font-semibold text-brand-primary">25+ clients</span> trust me to automate their workflows
-            </p>
-          </motion.div>
         </div>
 
         {/* Right: Interactive Visual with Spline 3D Embed */}
-        <div className="lg:col-span-5 relative h-[520px] hidden lg:block">
+        <div className="lg:col-span-5 relative h-[320px] sm:h-[420px] lg:h-[520px] order-1 lg:order-2 w-full">
           {/* Glass panel wrapper */}
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="absolute inset-8 rounded-3xl overflow-hidden"
+            className="absolute inset-4 lg:inset-8 rounded-3xl overflow-hidden"
             style={{
               background: 'linear-gradient(135deg, color-mix(in sRGB, var(--secondary) 60%, transparent) 0%, color-mix(in sRGB, var(--background) 40%, transparent) 100%)',
               backdropFilter: 'blur(20px)',
@@ -217,9 +165,11 @@ export function HeroSection() {
           </motion.div>
 
           {/* Floating Tech Cards */}
-          {techCards.map((card) => (
-            <FloatingCard key={card.id} card={card} springX={springX} springY={springY} />
-          ))}
+          <div className="hidden lg:block">
+            {techCards.map((card) => (
+              <FloatingCard key={card.id} card={card} springX={springX} springY={springY} />
+            ))}
+          </div>
         </div>
       </div>
 

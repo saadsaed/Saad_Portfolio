@@ -75,9 +75,7 @@ export function Navbar() {
               className={`relative text-sm font-medium transition-colors duration-200 ${
                 activeLink === link.href
                   ? 'text-brand-tertiary'
-                  : isScrolled
-                    ? 'text-zinc-800 dark:text-zinc-200 hover:text-brand-tertiary'
-                    : 'text-zinc-800 dark:text-white/80 hover:text-brand-primary dark:hover:text-white'
+                  : 'text-brand-primary hover:text-brand-tertiary'
               }`}
             >
               {link.label}
@@ -168,7 +166,7 @@ export function Navbar() {
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: i * 0.06 }}
-                  className="text-base font-semibold text-zinc-800 dark:text-zinc-200 hover:text-brand-tertiary py-2 border-b border-[rgba(195,198,215,0.3)] dark:border-white/5 transition-colors"
+                  className="text-base font-semibold text-brand-primary hover:text-brand-tertiary py-2 border-b border-[rgba(195,198,215,0.3)] dark:border-white/5 transition-colors"
                 >
                   {link.label}
                 </motion.a>
