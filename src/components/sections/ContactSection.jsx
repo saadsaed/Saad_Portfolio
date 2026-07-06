@@ -59,7 +59,7 @@ export function ContactSection() {
   const onSubmit = async (data) => {
     setIsSubmitting(true)
     try {
-      const accessKey = import.meta.env.VITE_WEB3FORMS_KEY || 'YOUR_ACCESS_KEY_HERE'
+      const accessKey = import.meta.env.VITE_WEB3FORMS_KEY || 'bad30876-8e8a-489e-9e88-616dca80e633'
       const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 
