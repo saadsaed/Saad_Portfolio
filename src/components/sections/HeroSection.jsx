@@ -159,8 +159,11 @@ export function HeroSection() {
             <iframe
               src="https://my.spline.design/blocks-sP55hAius9ZxmTBm1yOG4i6S/"
               frameBorder="0"
-              width="100%"
-              height="100%"
+              style={{
+                width: 'calc(100% + 140px)',
+                height: 'calc(100% + 40px)',
+                transform: 'translate(-70px, -20px)',
+              }}
             ></iframe>
           </motion.div>
 
