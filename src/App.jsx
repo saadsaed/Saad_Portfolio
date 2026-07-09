@@ -4,7 +4,6 @@ import { HeroSection } from '@/components/sections/HeroSection'
 import { AboutSection } from '@/components/sections/AboutSection'
 import { ServicesSection } from '@/components/sections/ServicesSection'
 import { SkillsSection } from '@/components/sections/SkillsSection'
-import { WorkflowSection } from '@/components/sections/WorkflowSection'
 import { ProjectsSection } from '@/components/sections/ProjectsSection'
 import { ResultsSection } from '@/components/sections/ResultsSection'
 import { TimelineSection } from '@/components/sections/TimelineSection'
@@ -18,11 +17,10 @@ export default function App() {
         <HeroSection />
         <AboutSection />
         <ServicesSection />
-        <SkillsSection />
-        <WorkflowSection />
-        <ProjectsSection />
-        <ResultsSection />
         <TimelineSection />
+        <ProjectsSection />
+        <SkillsSection />
+        <ResultsSection />
         <ContactSection />
       </main>
       <Footer />

@@ -37,9 +37,9 @@ const projectTypes = [
 ]
 
 const socials = [
-  { icon: LinkedinIcon, label: 'LinkedIn', href: 'https://linkedin.com', color: '#0a66c2', bg: 'rgba(10,102,194,0.1)' },
-  { icon: GithubIcon, label: 'GitHub', href: 'https://github.com', color: '#131b2e', bg: 'rgba(19,27,46,0.1)' },
-  { icon: MessageCircle, label: 'WhatsApp', href: 'https://wa.me/1234567890', color: '#25d366', bg: 'rgba(37,211,102,0.1)' },
+  { icon: LinkedinIcon, label: 'LinkedIn', href: 'https://www.linkedin.com/in/saadsaeed7/', color: '#0a66c2', bg: 'rgba(10,102,194,0.1)' },
+  { icon: GithubIcon, label: 'GitHub', href: 'https://github.com/saadsaed', color: '#131b2e', bg: 'rgba(19,27,46,0.1)' },
+  { icon: MessageCircle, label: 'WhatsApp', href: 'https://wa.me/923004668808', color: '#25d366', bg: 'rgba(37,211,102,0.1)' },
   { icon: Mail, label: 'Email', href: 'mailto:m.saadsaeed7223@gmail.com', color: '#004ac6', bg: 'rgba(0,74,198,0.1)' },
 ]
 
@@ -100,66 +100,68 @@ export function ContactSection() {
       <div className="container-max relative z-10">
         {/* Header */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
           className="text-center mb-14 space-y-4"
         >
-          <div className="section-label mx-auto w-fit">Get In Touch</div>
-          <h2 className="text-[clamp(28px,4vw,40px)] font-bold tracking-tight text-brand-primary">
-            Let's <span className="electric-gradient-text">Automate</span> Your Business
+          <div className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--accent-orange)]">
+            07 — Contact
+          </div>
+          <h2 className="text-[clamp(28px,4vw,40px)] font-display text-brand-primary leading-[1.2] font-normal max-w-xl mx-auto">
+            Let's work together
           </h2>
-          <p className="text-zinc-300 text-lg max-w-xl mx-auto">
+          <p className="text-zinc-500 text-sm max-w-xl mx-auto">
             Ready to buy back your time? Fill out the form and I'll be in touch within 24 hours with a custom plan.
           </p>
         </motion.div>
 
-        <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="max-w-[1120px] mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
           {/* Left: Info */}
           <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
             className="space-y-6"
           >
             {/* Quick info */}
-            <div className="glass-effect rounded-2xl p-6 space-y-4 border border-zinc-200 dark:border-white/10 bg-transparent">
-              <h3 className="font-bold text-brand-primary">Quick Info</h3>
+            <div className="glass-card bg-[var(--secondary)] space-y-4">
+              <h3 className="font-display italic text-lg text-brand-primary font-normal">Quick Info</h3>
               {[
                 { icon: Clock, label: 'Response Time', value: 'Within 24 hours' },
                 { icon: MapPin, label: 'Available', value: 'Worldwide (Remote)' },
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-3">
-                  <div className="w-9 h-9 rounded-lg bg-[rgba(110,231,183,0.08)] flex items-center justify-center flex-shrink-0">
-                    <item.icon size={16} className="text-[var(--accent)]" />
+                  <div className="w-8 h-8 rounded-[var(--radius)] bg-[var(--background)] flex items-center justify-center flex-shrink-0 border border-[var(--hairline)]">
+                    <item.icon size={14} className="text-[var(--accent)]" />
                   </div>
                   <div>
-                    <div className="font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-500">{item.label}</div>
-                    <div className="font-semibold text-brand-primary text-sm mt-0.5">{item.value}</div>
+                    <div className="font-mono text-[9px] font-semibold uppercase tracking-wider text-zinc-500">{item.label}</div>
+                    <div className="font-mono text-xs text-brand-primary mt-0.5">{item.value}</div>
                   </div>
                 </div>
               ))}
             </div>
 
             {/* Social links */}
-            <div className="glass-effect rounded-2xl p-6 space-y-4 border border-zinc-200 dark:border-white/10 bg-transparent">
-              <h3 className="font-bold text-brand-primary">Connect With Me</h3>
+            <div className="glass-card bg-[var(--secondary)] space-y-4">
+              <h3 className="font-display italic text-lg text-brand-primary font-normal">Connect With Me</h3>
               {socials.map((social) => (
                 <a
                   key={social.label}
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-3 group p-2 -m-2 rounded-xl hover:bg-zinc-100 dark:hover:bg-white/5 transition-colors"
+                  className="flex items-center gap-3 group p-2 -m-2 rounded-[var(--radius)] hover:bg-[var(--background)] transition-colors"
                 >
                   <div
-                    className="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0 transition-transform group-hover:scale-110 bg-zinc-100 dark:bg-white/5 border border-zinc-200 dark:border-white/10"
+                    className="w-8 h-8 rounded-[var(--radius)] flex items-center justify-center flex-shrink-0 transition-transform group-hover:scale-105 bg-[var(--background)] border border-[var(--hairline)]"
                   >
-                    <social.icon size={18} style={{ color: 'var(--accent)' }} />
+                    <social.icon size={14} style={{ color: 'var(--accent)' }} />
                   </div>
-                  <span className="font-semibold text-zinc-450 group-hover:text-brand-primary transition-colors">{social.label}</span>
+                  <span className="font-mono text-xs uppercase tracking-wider text-zinc-550 group-hover:text-[var(--accent)] transition-colors">{social.label}</span>
                 </a>
               ))}
             </div>
@@ -167,16 +169,13 @@ export function ContactSection() {
 
           {/* Right: Form */}
           <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
             className="lg:col-span-2"
           >
-            <div className="glass-card rounded-[20px] p-8 relative overflow-hidden border border-zinc-200 dark:border-white/10 bg-transparent">
-              {/* Gradient border top */}
-              <div className="absolute top-0 left-0 right-0 h-0.5 electric-gradient" />
-
+            <div className="glass-card bg-[var(--secondary)] relative overflow-hidden">
               <AnimatePresence mode="wait">
                 {isSubmitted ? (
                   <motion.div

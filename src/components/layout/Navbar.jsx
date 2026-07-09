@@ -47,11 +47,11 @@ export function Navbar() {
       transition={{ duration: 0.6, ease: [0.4, 0, 0.2, 1] }}
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-[rgba(250,248,255,0.85)] dark:bg-[rgba(11,11,12,0.85)] backdrop-blur-[24px] border-b border-[rgba(195,198,215,0.4)] dark:border-[rgba(255,255,255,0.08)] shadow-[0_4px_24px_rgba(15,23,42,0.06)] dark:shadow-[0_4px_24px_rgba(0,0,0,0.3)]'
+          ? 'bg-[rgba(239,234,224,0.92)] dark:bg-[rgba(11,13,16,0.92)] backdrop-blur-[6px] border-b border-[rgba(11,13,16,0.09)] dark:border-[rgba(239,234,224,0.09)]'
           : 'bg-transparent'
       }`}
     >
-      <div className="max-w-[1280px] mx-auto px-6 h-20 flex items-center justify-between">
+      <div className="max-w-[1120px] mx-auto px-6 h-20 flex items-center justify-between">
         {/* Logo */}
         <a
           href="#top"
@@ -61,7 +61,7 @@ export function Navbar() {
           <img
             src="/logo.svg"
             alt="AI.ENGINEER Logo"
-            className="h-10 w-auto object-contain group-hover:scale-105 transition-transform filter dark:brightness-100 brightness-0 dark:invert-0 invert"
+            className="h-10 w-auto object-contain group-hover:scale-105 transition-transform filter brightness-0 dark:invert"
           />
         </a>
 
@@ -72,17 +72,17 @@ export function Navbar() {
               key={link.href}
               href={link.href}
               onClick={(e) => handleNavClick(e, link.href)}
-              className={`relative text-sm font-medium transition-colors duration-200 ${
+              className={`relative font-mono text-xs uppercase tracking-wider transition-colors duration-200 ${
                 activeLink === link.href
-                  ? 'text-brand-tertiary'
-                  : 'text-brand-primary hover:text-brand-tertiary'
+                  ? 'text-[var(--accent)] font-bold'
+                  : 'text-[var(--text)]/70 hover:text-[var(--accent)]'
               }`}
             >
               {link.label}
               {activeLink === link.href && (
                 <motion.div
                   layoutId="nav-indicator"
-                  className="absolute -bottom-1 left-0 right-0 h-0.5 electric-gradient rounded-full"
+                  className="absolute -bottom-1 left-0 right-0 h-0.5 bg-[var(--accent)] rounded-full"
                 />
               )}
             </a>
@@ -107,10 +107,9 @@ export function Navbar() {
           <a
             href="#contact"
             onClick={(e) => handleNavClick(e, '#contact')}
-            className="hidden md:flex btn-primary text-sm py-2.5 px-5"
+            className="hidden md:flex font-mono text-xs uppercase tracking-wider border border-[var(--text)]/30 hover:border-[var(--accent)] text-[var(--text)]/90 hover:text-[var(--accent)] px-4 py-2 rounded-[var(--radius)] transition-all duration-200"
           >
-            Hire Me
-            <Zap size={15} className="fill-white" />
+            Book a call
           </a>
 
           {/* Mobile hamburger */}
@@ -155,7 +154,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3, ease: [0.4, 0, 0.2, 1] }}
-            className="md:hidden border-t border-[rgba(195,198,215,0.4)] dark:border-[rgba(255,255,255,0.08)] bg-[rgba(250,248,255,0.95)] dark:bg-[rgba(11,11,12,0.95)] backdrop-blur-[24px] overflow-hidden"
+            className="md:hidden border-t border-[rgba(11,13,16,0.09)] dark:border-[rgba(239,234,224,0.09)] bg-[rgba(239,234,224,0.95)] dark:bg-[rgba(11,11,12,0.95)] backdrop-blur-[6px] overflow-hidden"
           >
             <div className="px-6 py-6 flex flex-col gap-4">
               {navLinks.map((link, i) => (
@@ -166,7 +165,7 @@ export function Navbar() {
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: i * 0.06 }}
-                  className="text-base font-semibold text-brand-primary hover:text-brand-tertiary py-2 border-b border-[rgba(195,198,215,0.3)] dark:border-white/5 transition-colors"
+                  className="font-mono text-xs uppercase tracking-wider text-brand-primary hover:text-[var(--accent)] py-2 border-b border-[rgba(11,13,16,0.09)] dark:border-white/5 transition-colors"
                 >
                   {link.label}
                 </motion.a>
@@ -177,9 +176,9 @@ export function Navbar() {
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.35 }}
-                className="btn-primary justify-center mt-2"
+                className="font-mono text-xs uppercase tracking-wider border border-[var(--text)]/30 hover:border-[var(--accent)] text-[var(--text)]/90 hover:text-[var(--accent)] px-4 py-2.5 rounded-[var(--radius)] transition-all duration-200 text-center"
               >
-                Hire Me <Zap size={16} className="fill-white" />
+                Book a call
               </motion.a>
             </div>
           </motion.div>

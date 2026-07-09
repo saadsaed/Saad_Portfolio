@@ -42,18 +42,18 @@ const footerLinks = [
     links: [
       { label: 'Contact Me', href: '#contact' },
       { label: 'Book a Call', href: '#contact' },
-      { label: 'GitHub', href: 'https://github.com', external: true },
-      { label: 'LinkedIn', href: 'https://linkedin.com', external: true },
+      { label: 'GitHub', href: 'https://github.com/saadsaed', external: true },
+      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/saadsaeed7/', external: true },
     ],
   },
 ]
 
 const socialLinks = [
-  { Icon: GithubIcon, href: 'https://github.com', label: 'GitHub' },
-  { Icon: LinkedinIcon, href: 'https://linkedin.com', label: 'LinkedIn' },
+  { Icon: GithubIcon, href: 'https://github.com/saadsaed', label: 'GitHub' },
+  { Icon: LinkedinIcon, href: 'https://www.linkedin.com/in/saadsaeed7/', label: 'LinkedIn' },
   { Icon: TwitterXIcon, href: 'https://twitter.com', label: 'Twitter' },
   { Icon: Mail, href: 'mailto:m.saadsaeed7223@gmail.com', label: 'Email' },
-  { Icon: MessageCircle, href: 'https://wa.me/1234567890', label: 'WhatsApp' },
+  { Icon: MessageCircle, href: 'https://wa.me/923004668808', label: 'WhatsApp' },
 ]
 
 export function Footer() {
@@ -66,21 +66,21 @@ export function Footer() {
   }
 
   return (
-    <footer className="bg-[var(--secondary)] text-brand-primary border-t border-zinc-200 dark:border-white/5 transition-colors">
+    <footer className="bg-[var(--secondary)] text-[var(--text)] border-t border-[var(--hairline)] transition-colors">
       {/* Top section */}
-      <div className="max-w-[1280px] mx-auto px-6 pt-16 pb-12">
+      <div className="max-w-[1120px] mx-auto px-6 pt-16 pb-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
           {/* Brand */}
           <div className="lg:col-span-2 space-y-5">
             <div className="flex items-center gap-2.5">
               <img
                 src="/logo.svg"
-                alt="AI.ENGINEER Logo"
-                className="h-10 w-auto object-contain filter dark:brightness-100 brightness-0 dark:invert-0 invert"
+                alt="Pegasus Valley Logo"
+                className="h-10 w-auto object-contain filter brightness-0 dark:invert"
               />
             </div>
-            <p className="text-[#c3c6d7] text-sm leading-relaxed max-w-xs">
-              Building the intelligent systems that power tomorrow's businesses. Expert AI automation, web development, and workflow engineering.
+            <p className="text-zinc-400 text-sm leading-relaxed max-w-xs">
+              Pegasus Valley builds the invisible infrastructure behind fast-moving businesses.
             </p>
             {/* Social Links */}
             <div className="flex items-center gap-3">
@@ -91,7 +91,7 @@ export function Footer() {
                   target={social.href.startsWith('http') ? '_blank' : undefined}
                   rel={social.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                   aria-label={social.label}
-                  className="w-9 h-9 rounded-lg bg-zinc-100 dark:bg-white/10 hover:bg-zinc-200 dark:hover:bg-white/20 flex items-center justify-center text-zinc-450 hover:text-brand-primary border border-zinc-200 dark:border-white/10 transition-all duration-200 hover:-translate-y-0.5"
+                  className="w-9 h-9 rounded-[var(--radius)] bg-[var(--background)] hover:bg-[var(--secondary)] flex items-center justify-center text-zinc-450 hover:text-[var(--accent)] border border-[var(--hairline)] transition-all duration-200 hover:-translate-y-0.5"
                 >
                   <social.Icon />
                 </a>
@@ -102,7 +102,7 @@ export function Footer() {
           {/* Links */}
           {footerLinks.map((group) => (
             <div key={group.title} className="space-y-4">
-              <h4 className="font-mono text-xs font-semibold tracking-widest uppercase text-[#737686]">
+              <h4 className="font-mono text-xs font-semibold tracking-widest uppercase text-zinc-400">
                 {group.title}
               </h4>
               <ul className="space-y-2.5">
@@ -113,7 +113,7 @@ export function Footer() {
                       target={link.external ? '_blank' : undefined}
                       rel={link.external ? 'noopener noreferrer' : undefined}
                       onClick={(e) => handleNavClick(e, link.href)}
-                      className="text-sm text-[#c3c6d7] hover:text-brand-primary transition-colors duration-200"
+                      className="text-sm text-zinc-400 hover:text-[var(--accent)] transition-colors duration-200"
                     >
                       {link.label}
                     </a>
@@ -126,14 +126,14 @@ export function Footer() {
       </div>
 
       {/* Bottom bar */}
-      <div className="border-t border-zinc-200 dark:border-white/10">
-        <div className="max-w-[1280px] mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="font-mono text-xs text-[#737686]">
-            © {new Date().getFullYear()} AI.ENGINEER. Built with precision &amp; passion.
+      <div className="border-t border-[var(--hairline)]">
+        <div className="max-w-[1120px] mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="font-mono text-xs text-zinc-500">
+            © {new Date().getFullYear()} Pegasus Valley. Built with precision &amp; passion.
           </p>
           <div className="flex items-center gap-6">
-            <a href="/privacy" className="font-mono text-xs text-[#737686] hover:text-brand-primary transition-colors">Privacy</a>
-            <a href="/terms" className="font-mono text-xs text-[#737686] hover:text-brand-primary transition-colors">Terms</a>
+            <a href="/privacy" className="font-mono text-xs text-zinc-500 hover:text-[var(--accent)] transition-colors">Privacy</a>
+            <a href="/terms" className="font-mono text-xs text-zinc-500 hover:text-[var(--accent)] transition-colors">Terms</a>
           </div>
         </div>
       </div>

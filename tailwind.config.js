@@ -48,8 +48,9 @@ export default {
         },
       },
       fontFamily: {
-        inter: ['"Plus Jakarta Sans"', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'monospace'],
+        display: ['"Fraunces"', 'serif'],
+        inter: ['"Inter"', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', 'monospace'],
       },
       fontSize: {
         'display-lg': ['clamp(40px,6vw,64px)', { lineHeight: '1.1', letterSpacing: '-0.04em', fontWeight: '800' }],
