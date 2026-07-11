@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { Cpu } from 'lucide-react'
+import AnimatedTerminal from '@/components/ui/AnimatedTerminal'
 
 export function AboutSection() {
   return (
@@ -40,27 +41,7 @@ export function AboutSection() {
             <div className="relative border border-[var(--hairline)] bg-[var(--secondary)] rounded-[var(--radius)] overflow-hidden aspect-square flex items-center justify-center">
               <div className="absolute inset-0 bg-transparent">
                 {/* Code editor mockup */}
-                <div className="absolute inset-8 rounded-[var(--radius)] border border-[var(--hairline)] bg-[var(--background)] overflow-hidden">
-                  <div className="h-8 border-b border-[var(--hairline)] flex items-center px-4 gap-1.5">
-                    {['#ff5f57','#ffbd2e','#28c940'].map((c,i) => (
-                      <div key={i} className="w-2.5 h-2.5 rounded-full opacity-60" style={{ background: c }} />
-                    ))}
-                    <div className="ml-4 h-3.5 w-32 rounded-[var(--radius)] bg-[var(--secondary)]" />
-                  </div>
-                  <div className="p-4 space-y-2 font-mono text-[10.5px]">
-                    {[
-                      { color: 'var(--accent)', text: 'const system = new PegasusValley({' },
-                      { color: 'var(--accent-muted)', text: '  automation: "n8n + Make.com",' },
-                      { color: 'var(--accent-muted)', text: '  reasoning: "Gemini + Claude",' },
-                      { color: 'var(--accent-muted)', text: '  interfaces: "React / Next.js",' },
-                      { color: 'var(--accent)', text: '});' },
-                      { color: 'var(--accent-orange)', text: '' },
-                      { color: 'var(--text)', text: 'await system.runWhileYouSleep();' },
-                    ].map((line, i) => (
-                      <div key={i} style={{ color: line.color, opacity: 0.95 }}>{line.text}</div>
-                    ))}
-                  </div>
-                </div>
+                <AnimatedTerminal />
               </div>
             </div>
 
